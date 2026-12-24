@@ -82,11 +82,11 @@ Everything profiled for Culture Amp is published on APIs.io rather than in this 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### MCP servers (1)
 
-GraphQL schemas.
+Model Context Protocol servers that expose the API to agents.
 
-- [Moved to /providers/culture-amp/](https://apis.io/graphqls/culture-amp/culture-amp-graphql/)
+- [Culture Amp MCP server (candidate)](https://apis.io/servers/culture-amp/culture-amp-mcp-server-candidate/)
 
 #### Agentic access (1)
 
@@ -94,13 +94,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Culture Amp Agentic Access](https://apis.io/agentic-access/culture-amp/culture-amp-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Employee](https://apis.io/schemas/culture-amp/culture-amp-employee/)
 - [ManagerReview](https://apis.io/schemas/culture-amp/culture-amp-manager-review/)
 - [PerformanceCycle](https://apis.io/schemas/culture-amp/culture-amp-performance-cycle/)
+- [SurveyFactorsResponse](https://apis.io/schemas/culture-amp/culture-amp-survey-factors-response/)
+- [SurveyQuestionResponse](https://apis.io/schemas/culture-amp/culture-amp-survey-question-response/)
+- [SurveyQuestionsResponse](https://apis.io/schemas/culture-amp/culture-amp-survey-questions-response/)
+- [SurveyRespsResponse](https://apis.io/schemas/culture-amp/culture-amp-survey-resps-response/)
+- [SurveySectionsResponse](https://apis.io/schemas/culture-amp/culture-amp-survey-sections-response/)
+- [SurveysResponse](https://apis.io/schemas/culture-amp/culture-amp-surveys-response/)
 
 #### JSON-LD (1)
 
@@ -134,13 +140,16 @@ Postman and Open Collection request collections.
 - [Culture Amp Public Employees Performance API](https://apis.io/collections/culture-amp/postman-culture-amp-performance-api/)
 - [Culture Amp Public Employees Surveys API](https://apis.io/collections/culture-amp/postman-culture-amp-surveys-api/)
 
-#### Overlays (3)
+#### Overlays (6)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Culture Amp Employees Api Overlay](https://apis.io/overlays/culture-amp/culture-amp-employees-api-overlay/)
+- [Culture Amp Employees Api Phrasing Overlay](https://apis.io/overlays/culture-amp/culture-amp-employees-api-phrasing-overlay/)
 - [Culture Amp Performance Api Overlay](https://apis.io/overlays/culture-amp/culture-amp-performance-api-overlay/)
+- [Culture Amp Performance Api Phrasing Overlay](https://apis.io/overlays/culture-amp/culture-amp-performance-api-phrasing-overlay/)
 - [Culture Amp Surveys Api Overlay](https://apis.io/overlays/culture-amp/culture-amp-surveys-api-overlay/)
+- [Culture Amp Surveys Api Phrasing Overlay](https://apis.io/overlays/culture-amp/culture-amp-surveys-api-phrasing-overlay/)
 
 #### Governance rules (2)
 
@@ -201,40 +210,47 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 60.8** — strong · rubric 0.24.0 · scored 2026-10-20
+**Kin Score 69.1** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 69.0 |
-| Contract governance | 43.6 |
-| Operational transparency | 39.5 |
-| Developer ergonomics | 51.7 |
-| Access clarity | 55.3 |
+| Discoverability | 85.7 |
+| Contract quality | 76.5 |
+| Contract governance | 45.5 |
+| Operational transparency | 61.9 |
+| Developer ergonomics | 45.8 |
+| Access clarity | 72.3 |
 
-**Agent readiness 47.3** — agent-native
+**Agent readiness 42.6** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | na |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | na |
-| Error Semantics | documented (partial credit) |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
-| Well Known Catalog | yes |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | — |
-| Protected Resource Metadata | verified |
+| Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 47.1** — Employment & Payroll
 
